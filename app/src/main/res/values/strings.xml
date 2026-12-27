@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mindo</string>
+    <string name="accessibility_label">Mindo Video Counter</string>
+    <string name="accessibility_description">Counts YouTube Long videos, YouTube Shorts, Instagram Reels, and TikTok videos locally on your device to trigger your Grayscale Break and daily lock. No data leaves your phone.</string>
+</resources>
